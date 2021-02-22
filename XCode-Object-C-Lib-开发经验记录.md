@@ -35,7 +35,7 @@ ${project_name}/${project_name}.podspec 里的 s.author 与此一致
 trunk 账号 与此一致
 ```
 3. 将代码上传到 Github 仓库中
-4. 创建 tag，版本号与 ${project_name}/${project_name}.podspec 里的 s.version 与此一致
+4. 创建 tag，版本号与 `${project_name}/${project_name}.podspec` 里的 s.version 与此一致
 5. 在项目根目录下执行 `pod spec lint ${project_name}.podspec --allow-warnings` 检查配置
 6. 在项目根目录下执行 `pod trunk push ${project_name}.podspec --allow-warnings` 上传项目到 trunk [仓库](https://cocoapods.org)
 7. 等待一天后即可在其他项目中使用 `pod '${model_name}'` 引入该库
