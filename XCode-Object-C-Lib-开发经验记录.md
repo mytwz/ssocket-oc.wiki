@@ -31,8 +31,8 @@ What is your class prefix?
 git config --global user.name "${username}"
 git config --global user.email #{email_address}
 
-${project_name}/${project_name}.podspec 里的 s.author 与此一致
-trunk 账号 与此一致
+# ${project_name}/${project_name}.podspec 里的 s.author 与此一致
+# trunk 账号 与此一致
 ```
 3. 将代码上传到 Github 仓库中
 4. 创建 tag，版本号与 `${project_name}/${project_name}.podspec` 里的 s.version 与此一致
